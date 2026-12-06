@@ -38,3 +38,15 @@
 www.{$APP_DOMAIN}, {$LEGACY_APP_DOMAIN} {
 	redir https://{$APP_DOMAIN}{uri} permanent
 }
+
+# Valorize Bot: panel del propietario y plataforma multiusuario. Instalado en el
+# propio servidor (/opt/valorize-bot, servicios valorize-bot y valorize-plataforma);
+# los servicios *-puente (socat) exponen 18765/18766 para este Caddy.
+bot.{$APP_DOMAIN}, bot.{$LEGACY_APP_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy host.docker.internal:18765
+}
+app.bot.{$APP_DOMAIN}, app.bot.{$LEGACY_APP_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy host.docker.internal:18766
+}

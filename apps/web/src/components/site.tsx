@@ -29,7 +29,7 @@ export const CORPORATE_NAV: NavItem[] = [
 ];
 
 /** Plataforma del bot de inversión (servidor propio). */
-export const BOT_PLATFORM_URL = 'https://app.35-158-194-107.sslip.io/login';
+export const BOT_PLATFORM_URL = 'https://app.bot.15-217-105-20.sslip.io/login';
 
 /** Navegación dentro de la categoría BOT. */
 export const BOT_NAV: NavItem[] = [
