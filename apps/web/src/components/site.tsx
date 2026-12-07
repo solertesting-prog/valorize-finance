@@ -34,6 +34,7 @@ export const BOT_PLATFORM_URL = 'https://app.bot.15-217-105-20.sslip.io/login';
 /** Navegación dentro de la categoría BOT. */
 export const BOT_NAV: NavItem[] = [
   { href: '/bot#metodo', label: 'Método' },
+  { href: '/bot#resultados', label: 'Resultados' },
   { href: '/bot#riesgo', label: 'Riesgo' },
   { href: '/bot#transparencia', label: 'Transparencia' },
   { href: '/bot#acceso', label: 'Acceso' },

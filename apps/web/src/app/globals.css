@@ -591,3 +591,4 @@ dialog.modal .foot { display: flex; justify-content: flex-end; gap: 8px; padding
 .site-subnav a { color: var(--fog); text-decoration: none; padding: 6px 12px; border-radius: 8px; font-size: var(--t-sm); white-space: nowrap; }
 .site-subnav a:hover { color: var(--paper); background: var(--slate); }
 .site-subnav a.back { margin-right: 8px; padding-left: 0; }
+.bot-grafica { width: 100%; height: auto; display: block; }

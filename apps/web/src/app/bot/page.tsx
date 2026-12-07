@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { BOT_NAV, BOT_PLATFORM_URL, SitePage } from '@/components/site';
 import { Icon } from '@/components/ui';
+import { BotResultados } from '@/components/bot-resultados';
 
 const FACTS: [string, string][] = [
   ['1 %', 'del capital como riesgo máximo por operación'],
@@ -147,6 +148,17 @@ export default function Bot() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="s-section alt" id="resultados">
+        <div className="site-wrap">
+          <div className="s-head">
+            <span className="kicker">Resultados en directo</span>
+            <h2>Cómo le va al bot ahora mismo</h2>
+            <p>Datos reales de su funcionamiento, comparados con comprar y mantener bitcoin.</p>
+          </div>
+          <BotResultados />
         </div>
       </section>
 
