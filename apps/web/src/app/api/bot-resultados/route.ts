@@ -3,7 +3,9 @@ import { NextResponse } from 'next/server';
 // Resultados públicos de Valorize Bot (modo simulado) para la página /bot.
 // Lee la página pública del bot (BOT_PUBLICO_URL = https://bot.…/p/<código>) en el
 // servidor y devuelve solo cifras agregadas en porcentaje: nunca importes.
-export const revalidate = 300;
+// Dinámica: la variable BOT_PUBLICO_URL solo existe en ejecución (no al compilar);
+// la caché de 5 minutos la lleva el propio fetch.
+export const dynamic = 'force-dynamic';
 
 type Punto = [number, number];
 
